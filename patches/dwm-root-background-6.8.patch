@@ -1,0 +1,22 @@
+--- a/dwm.c
++++ b/dwm.c
+@@ -1698,6 +1698,8 @@
+ 	scheme = ecalloc(LENGTH(colors), sizeof(Clr *));
+ 	for (i = 0; i < LENGTH(colors); i++)
+ 		scheme[i] = drw_scm_create(drw, colors[i], 3);
++	XSetWindowBackground(dpy, root, scheme[SchemeNorm][ColBg].pixel);
++	XClearWindow(dpy, root);
+ 	/* init bars */
+ 	updatebars();
+ 	updatestatus();
+@@ -2320,6 +2322,10 @@
+ #endif /* __OpenBSD__ */
+ 	scan();
+ 	runautostart();
++	XSync(dpy, False);
++	usleep(500000);
++	drawbars();
++	XSync(dpy, False);
+ 	run();
+ 	cleanup();
+ 	XCloseDisplay(dpy);

@@ -1,0 +1,12 @@
+#!/bin/sh
+set -eu
+self=$(readlink -f "$0" 2>/dev/null || printf '%s' "$0")
+prefix=$(CDPATH='' cd -- "$(dirname -- "$self")/.." && pwd)
+lib=${FOCUS_OPS_LIB:-"$prefix/lib/focus-ops"}
+if [ ! -d "$lib/focus_ops" ]; then
+	echo "focus-ops: package not found at $lib/focus_ops" >&2
+	exit 1
+fi
+PYTHONPATH="$lib${PYTHONPATH:+:$PYTHONPATH}"
+export PYTHONPATH
+exec python3 -m focus_ops "$@"

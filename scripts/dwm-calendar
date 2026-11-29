@@ -1,0 +1,95 @@
+#!/bin/sh
+set -u
+
+cache_dir=${XDG_CACHE_HOME:-$HOME/.cache}/dwm
+cache_file=$cache_dir/calendar-status
+now=$(date +%s)
+
+if [ -r "$cache_file" ]; then
+	IFS=' ' read -r stamp_value cached || :
+	case ${stamp_value:-} in
+		''|*[!0-9]*) : ;;
+		*)
+			if [ -n "${cached:-}" ] && [ $((now - stamp_value)) -ge 0 ] &&
+			   [ $((now - stamp_value)) -lt 30 ]; then
+				printf '%s\n' "$cached"
+				exit 0
+			fi
+			;;
+	esac
+fi
+
+out=$(python3 - <<'PY'
+import datetime
+import glob
+import os
+import sqlite3
+
+UTC = datetime.timezone.utc
+nowdt = datetime.datetime.now().astimezone()
+events = []
+for db in glob.glob(os.path.expanduser('~/.cache/evolution/calendar/*/cache.db')):
+    try:
+        con = sqlite3.connect('file:' + db + '?mode=ro', uri=True)
+        cur = con.execute(
+            'select summary, occur_start, occur_end from ECacheObjects '
+            'where summary is not null and occur_start is not null'
+        )
+        for summary, start, end in cur:
+            start = (start or '').strip()
+            end = (end or '').strip()
+            if len(start) < 12:
+                continue
+            try:
+                st = datetime.datetime.strptime(start, '%Y%m%d%H%M%S').replace(tzinfo=UTC)
+            except ValueError:
+                continue
+            st = st.astimezone()
+            if st > nowdt:
+                events.append(('next', start, summary))
+                continue
+            if len(end) < 12:
+                continue
+            try:
+                en = datetime.datetime.strptime(end, '%Y%m%d%H%M%S').replace(tzinfo=UTC)
+            except ValueError:
+                continue
+            en = en.astimezone()
+            if st <= nowdt <= en and en - st <= datetime.timedelta(days=7):
+                events.append(('now', start, summary))
+        con.close()
+    except Exception:
+        pass
+
+def label(event):
+    start = event[1]
+    st = datetime.datetime.strptime(start, '%Y%m%d%H%M%S').replace(tzinfo=UTC).astimezone()
+    if st.date() == nowdt.date():
+        when = 'all-day' if st.strftime('%H%M') == '0000' else st.strftime('%H:%M')
+    else:
+        when = st.strftime('%m/%d') + (' all-day' if st.strftime('%H%M') == '0000' else st.strftime(' %H:%M'))
+    title = ' '.join(str(event[2]).split())[:18]
+    return when + ' ' + title
+
+now_events = [e for e in events if e[0] == 'now']
+next_events = [e for e in events if e[0] == 'next']
+current = max(now_events, key=lambda e: e[1]) if now_events else None
+upcoming = min(next_events, key=lambda e: e[1]) if next_events else None
+
+parts = []
+if current:
+    parts.append('now ' + label(current))
+if upcoming:
+    parts.append('next ' + label(upcoming))
+if parts:
+    print('CAL ' + ' | '.join(parts) + ' │ ')
+else:
+    print(' ')
+PY
+)
+
+[ -n "${out:-}" ] || out=' '
+
+mkdir -p "$cache_dir" 2>/dev/null || :
+printf '%s %s\n' "$now" "$out" > "$cache_file" 2>/dev/null || :
+printf '%s\n' "$out"

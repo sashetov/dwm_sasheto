@@ -1,0 +1,19 @@
+#!/bin/sh
+set -u
+
+iface=
+addr=
+if command -v ip >/dev/null 2>&1; then
+	iface=$(ip route show default 2>/dev/null | awk 'NR == 1 { print $5 }')
+	if [ -n "$iface" ]; then
+		addr=$(ip -4 addr show dev "$iface" scope global 2>/dev/null \
+			| awk '/inet / { print $2; exit }')
+		addr=${addr%%/*}
+	fi
+fi
+
+if [ -n "$addr" ]; then
+	printf 'IP %s │ \n' "$addr"
+else
+	printf ' \n'
+fi

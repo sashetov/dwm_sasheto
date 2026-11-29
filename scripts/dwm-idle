@@ -1,0 +1,28 @@
+#!/bin/sh
+set -u
+
+timeout=${DWM_LOCK_TIMEOUT:-}
+if [ -z "$timeout" ]; then
+	file=${XDG_CONFIG_HOME:-$HOME/.config}/dwm/lock-timeout
+	if [ -r "$file" ]; then
+		timeout=$(head -n 1 "$file" | tr -dc '0-9')
+	fi
+fi
+case ${timeout:-} in
+	''|*[!0-9]*) timeout=300 ;;
+esac
+
+if [ "$timeout" -gt 0 ]; then
+	xset s on
+	xset s "$timeout" 0
+	xset dpms 0 0 "$timeout"
+else
+	xset s off
+	xset -dpms
+fi
+
+if command -v xss-lock >/dev/null 2>&1; then
+	locker=$(command -v dwm-lock 2>/dev/null || :)
+	[ -n "$locker" ] || locker=/usr/bin/dwm-lock
+	exec xss-lock -- "$locker"
+fi

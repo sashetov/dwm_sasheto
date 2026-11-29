@@ -1,0 +1,19 @@
+#!/bin/sh
+set -u
+
+capacity=
+for file in /sys/class/power_supply/BAT*/capacity; do
+	[ -r "$file" ] || continue
+	value=$(cat "$file" 2>/dev/null) || continue
+	case $value in
+		''|*[!0-9]*) continue ;;
+	esac
+	capacity=$value
+	break
+done
+
+if [ -n "$capacity" ]; then
+	printf 'BAT %s%% │ \n' "$capacity"
+else
+	printf ' \n'
+fi

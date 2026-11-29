@@ -1,0 +1,54 @@
+#!/bin/sh
+set -u
+
+config_home=${XDG_CONFIG_HOME:-$HOME/.config}
+cache_home=${XDG_CACHE_HOME:-$HOME/.cache}
+cache_dir=$cache_home/dwm
+
+latest_cache_mtime() {
+	find "$cache_home/evolution/calendar" -name cache.db -printf '%T@\n' 2>/dev/null |
+		sort -n | tail -n 1
+}
+
+before=$(latest_cache_mtime)
+[ -n "$before" ] || before=0
+
+collections=
+for file in "$config_home"/evolution/sources/*.source; do
+	[ -r "$file" ] || continue
+	grep -q '^\[Collection\]' "$file" || continue
+	grep -q '^CalendarEnabled=true' "$file" || continue
+	uid=${file##*/}
+	uid=${uid%.source}
+	collections="$collections $uid"
+done
+
+if [ -z "$collections" ]; then
+	echo "dwm-calendar-sync: no CalDAV collection found" >&2
+	exit 1
+fi
+
+for uid in $collections; do
+	if ! gdbus call \
+		--session \
+		--dest org.gnome.evolution.dataserver.Sources5 \
+		--object-path /org/gnome/evolution/dataserver/SourceManager \
+		--method org.gnome.evolution.dataserver.SourceManager.RefreshBackend \
+		"$uid" >/dev/null 2>&1; then
+		echo "dwm-calendar-sync: refresh failed for $uid" >&2
+	fi
+done
+
+i=0
+while [ "$i" -lt 30 ]; do
+	sleep 1
+	after=$(latest_cache_mtime)
+	[ -n "$after" ] || after=0
+	if [ "$after" != "$before" ]; then
+		break
+	fi
+	i=$((i + 1))
+done
+
+rm -f "$cache_dir/calendar-status"
+"$(dirname "$0")/dwm-calendar"

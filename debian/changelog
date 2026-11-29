@@ -1,0 +1,122 @@
+dwm-sasheto (6.8-16) noble; urgency=medium
+
+  * Add focus-ops document/exam sessions, dwm-quiz, and dwm-lock-timeout.
+  * Fix dwm-idle ordering so the configured lock timeout is honored
+    (xset s on must precede xset s <timeout>).
+
+ -- dwm-sasheto maintainers <oss@vassilevski.com>  Sat, 28 Nov 2026 13:20:00 -0800
+
+dwm-sasheto (6.8-15) noble; urgency=medium
+
+  * Make Mod4+Print capture a selected rectangle, save it, and copy it to the
+    clipboard.
+
+ -- dwm-sasheto maintainers <oss@vassilevski.com>  Thu, 19 Nov 2026 01:00:00 -0800
+
+dwm-sasheto (6.8-14) noble; urgency=medium
+
+  * Ignore sentinel-length calendar events so recurring event masters do not
+    appear as the current event for days.
+
+ -- dwm-sasheto maintainers <oss@vassilevski.com>  Sat, 14 Nov 2026 20:05:00 -0800
+
+dwm-sasheto (6.8-13) noble; urgency=medium
+
+  * Move locking to Mod4+Shift+L and restore Mod4+L for increasing the
+    master width.
+
+ -- dwm-sasheto maintainers <oss@vassilevski.com>  Fri, 13 Nov 2026 22:15:00 -0800
+
+dwm-sasheto (6.8-12) noble; urgency=medium
+
+  * Cap notification text at 24 characters and hide it after 60 seconds
+    while keeping the count. Cap calendar event titles at 18 characters so
+    the date/time remains visible.
+
+ -- dwm-sasheto maintainers <oss@vassilevski.com>  Mon, 09 Nov 2026 01:15:00 -0800
+
+dwm-sasheto (6.8-10) noble; urgency=medium
+
+  * Suppress Evolution alarm notification text in slstatus; the calendar
+    module already shows the current and next events, so the reminder text
+    duplicated the current item and truncated before its start time.
+
+ -- dwm-sasheto maintainers <oss@vassilevski.com>  Fri, 06 Nov 2026 22:30:00 -0800
+
+dwm-sasheto (6.8-9) noble; urgency=medium
+
+  * Read notification state directly from dunst's D-Bus interface and
+    subscribe to PropertiesChanged so slstatus redraws immediately.
+  * Drop the dwm-notifications helper and its jq dependency.
+
+ -- dwm-sasheto maintainers <oss@vassilevski.com>  Fri, 06 Nov 2026 00:35:00 -0800
+
+dwm-sasheto (6.8-8) noble; urgency=medium
+
+  * Install slstatus as slstatus-sasheto to avoid the file collision with
+    suckless-tools' slstatus; dwm-session prefers the sasheto binary.
+  * Fix future-date calendar labels to show local HH:MM.
+
+ -- dwm-sasheto maintainers <oss@vassilevski.com>  Wed, 04 Nov 2026 18:50:00 -0800
+
+dwm-sasheto (6.8-7) noble; urgency=medium
+
+  * Add dwm-calendar-sync: trigger Evolution/CalDAV RefreshBackend,
+    wait for the EDS cache to change, then refresh dwm-calendar/slstatus.
+  * Convert calendar times to local time; show current and next events.
+
+ -- dwm-sasheto maintainers <oss@vassilevski.com>  Wed, 04 Nov 2026 11:50:00 -0800
+
+dwm-sasheto (6.8-6) noble; urgency=medium
+
+  * Convert EDS calendar timestamps from UTC to local time; show current and
+    next events with local start times.
+  * Use xscreensaver hacks behind xsecurelock; terminate local console
+    sessions when locking while preserving SSH sessions.
+
+ -- dwm-sasheto maintainers <oss@vassilevski.com>  Wed, 04 Nov 2026 11:40:00 -0800
+
+dwm-sasheto (6.8-5) noble; urgency=medium
+
+  * Fix calendar status to include current events and prefer the newest
+    overlapping start time.
+  * Drop physlock from the lock sequence; it exposed the GDM greeter on
+    another VT and left the session unreachable. Use xsecurelock only.
+
+ -- dwm-sasheto maintainers <oss@vassilevski.com>  Wed, 04 Nov 2026 09:45:00 -0800
+
+dwm-sasheto (6.8-4) noble; urgency=medium
+
+  * Add dwm-calendar status showing the current and next calendar events
+    with start times, sourced from the local Evolution Data Server cache.
+
+ -- dwm-sasheto maintainers <oss@vassilevski.com>  Wed, 04 Nov 2026 08:45:00 -0800
+
+dwm-sasheto (6.8-3) noble; urgency=medium
+
+  * Add idle/Super+L locking: xsecurelock then physlock, with xss-lock.
+  * Add editable ~/.config/dwm/lock-timeout (default 300s).
+  * Bind Super+L by physical keycode so it works under Bulgarian.
+
+ -- dwm-sasheto maintainers <oss@vassilevski.com>  Tue, 03 Nov 2026 23:05:00 -0800
+
+dwm-sasheto (6.8-2) noble; urgency=medium
+
+  * Add the sepia archival bar style and Ubuntu Mono Bold fonts.
+  * Switch languages with Super+Escape only; remove Super+].
+  * Add dwm-lang and notification-summary status modules.
+  * Add dwm-wallpaper and start evolution-alarm-notify for calendar popups.
+
+ -- dwm-sasheto maintainers <oss@vassilevski.com>  Tue, 03 Nov 2026 22:45:00 -0800
+
+dwm-sasheto (6.8-1) noble; urgency=medium
+
+  * Rebase on upstream dwm 6.8.
+  * Add a GDM/X session entry so dwm can be selected at login.
+  * Set a solid root background and force a startup redraw to prevent the
+    black-screen and stale-damage artifacts seen under GDM's -background none.
+  * Add dwm-session, which starts dunst and slstatus before dwm.
+  * Add the slstatus-sasheto package with curated status modules and helpers.
+  * Add portable screenshot and keyboard-layout helper scripts.
+
+ -- dwm-sasheto maintainers <oss@vassilevski.com>  Tue, 03 Nov 2026 12:00:00 -0800

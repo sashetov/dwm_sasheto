@@ -1,0 +1,32 @@
+#!/bin/sh
+set -eu
+
+dir=${DWM_SCREENSHOT_DIR:-$HOME/Pictures/Screenshots}
+mkdir -p "$dir"
+file="$dir/dwm-$(date +%Y%m%d-%H%M%S).png"
+
+copy() {
+	if command -v xclip >/dev/null 2>&1; then
+		xclip -selection clipboard -target image/png -i "$1" >/dev/null 2>&1 || :
+	elif command -v wl-copy >/dev/null 2>&1 && [ -n "${WAYLAND_DISPLAY:-}" ]; then
+		wl-copy --type image/png < "$1" >/dev/null 2>&1 || :
+	fi
+}
+
+if command -v maim >/dev/null 2>&1; then
+	maim -s "$file"
+elif command -v scrot >/dev/null 2>&1; then
+	scrot -s -o "$file"
+elif command -v gnome-screenshot >/dev/null 2>&1; then
+	gnome-screenshot -a -f "$file"
+elif command -v import >/dev/null 2>&1; then
+	import "$file"
+elif command -v xwd >/dev/null 2>&1 && command -v convert >/dev/null 2>&1; then
+	xwd -root -silent | convert xwd:- "$file"
+else
+	echo "dwm-screenshot: install maim, scrot, gnome-screenshot, or ImageMagick" >&2
+	exit 1
+fi
+
+copy "$file"
+printf '%s\n' "$file"

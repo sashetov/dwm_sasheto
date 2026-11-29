@@ -1,0 +1,1352 @@
+[
+ {
+  "problem": "Climbing Stairs",
+  "pattern": "1-D Dynamic Programming",
+  "difficulty": "Easy",
+  "link": "climbing-stairs/",
+  "code": "0070-climbing-stairs",
+  "url": "https://leetcode.com/problems/climbing-stairs/",
+  "video": "Y0lT9Fck7qI"
+ },
+ {
+  "problem": "Min Cost Climbing Stairs",
+  "pattern": "1-D Dynamic Programming",
+  "difficulty": "Easy",
+  "link": "min-cost-climbing-stairs/",
+  "code": "0746-min-cost-climbing-stairs",
+  "url": "https://leetcode.com/problems/min-cost-climbing-stairs/",
+  "video": "ktmzAZWkEZ0"
+ },
+ {
+  "problem": "Coin Change",
+  "pattern": "1-D Dynamic Programming",
+  "difficulty": "Medium",
+  "link": "coin-change/",
+  "code": "0322-coin-change",
+  "url": "https://leetcode.com/problems/coin-change/",
+  "video": "H9bfqozjoqs"
+ },
+ {
+  "problem": "Decode Ways",
+  "pattern": "1-D Dynamic Programming",
+  "difficulty": "Medium",
+  "link": "decode-ways/",
+  "code": "0091-decode-ways",
+  "url": "https://leetcode.com/problems/decode-ways/",
+  "video": "6aEyTjOwlJU"
+ },
+ {
+  "problem": "House Robber",
+  "pattern": "1-D Dynamic Programming",
+  "difficulty": "Medium",
+  "link": "house-robber/",
+  "code": "0198-house-robber",
+  "url": "https://leetcode.com/problems/house-robber/",
+  "video": "73r3KWiEvyk"
+ },
+ {
+  "problem": "House Robber II",
+  "pattern": "1-D Dynamic Programming",
+  "difficulty": "Medium",
+  "link": "house-robber-ii/",
+  "code": "0213-house-robber-ii",
+  "url": "https://leetcode.com/problems/house-robber-ii/",
+  "video": "rWAJCfYYOvM"
+ },
+ {
+  "problem": "Longest Increasing Subsequence",
+  "pattern": "1-D Dynamic Programming",
+  "difficulty": "Medium",
+  "link": "longest-increasing-subsequence/",
+  "code": "0300-longest-increasing-subsequence",
+  "url": "https://leetcode.com/problems/longest-increasing-subsequence/",
+  "video": "cjWnW0hdF1Y"
+ },
+ {
+  "problem": "Longest Palindromic Substring",
+  "pattern": "1-D Dynamic Programming",
+  "difficulty": "Medium",
+  "link": "longest-palindromic-substring/",
+  "code": "0005-longest-palindromic-substring",
+  "url": "https://leetcode.com/problems/longest-palindromic-substring/",
+  "video": "XYQecbcd6_c"
+ },
+ {
+  "problem": "Maximum Product Subarray",
+  "pattern": "1-D Dynamic Programming",
+  "difficulty": "Medium",
+  "link": "maximum-product-subarray/",
+  "code": "0152-maximum-product-subarray",
+  "url": "https://leetcode.com/problems/maximum-product-subarray/",
+  "video": "lXVy6YWFcRM"
+ },
+ {
+  "problem": "Palindromic Substrings",
+  "pattern": "1-D Dynamic Programming",
+  "difficulty": "Medium",
+  "link": "palindromic-substrings/",
+  "code": "0647-palindromic-substrings",
+  "url": "https://leetcode.com/problems/palindromic-substrings/",
+  "video": "4RACzI5-du8"
+ },
+ {
+  "problem": "Partition Equal Subset Sum",
+  "pattern": "1-D Dynamic Programming",
+  "difficulty": "Medium",
+  "link": "partition-equal-subset-sum/",
+  "code": "0416-partition-equal-subset-sum",
+  "url": "https://leetcode.com/problems/partition-equal-subset-sum/",
+  "video": "IsvocB5BJhw"
+ },
+ {
+  "problem": "Word Break",
+  "pattern": "1-D Dynamic Programming",
+  "difficulty": "Medium",
+  "link": "word-break/",
+  "code": "0139-word-break",
+  "url": "https://leetcode.com/problems/word-break/",
+  "video": "Sx9NNgInc3A"
+ },
+ {
+  "problem": "Burst Balloons",
+  "pattern": "2-D Dynamic Programming",
+  "difficulty": "Hard",
+  "link": "burst-balloons/",
+  "code": "0312-burst-balloons",
+  "url": "https://leetcode.com/problems/burst-balloons/",
+  "video": "VFskby7lUbw"
+ },
+ {
+  "problem": "Distinct Subsequences",
+  "pattern": "2-D Dynamic Programming",
+  "difficulty": "Hard",
+  "link": "distinct-subsequences/",
+  "code": "0115-distinct-subsequences",
+  "url": "https://leetcode.com/problems/distinct-subsequences/",
+  "video": "-RDzMJ33nx8"
+ },
+ {
+  "problem": "Longest Increasing Path In a Matrix",
+  "pattern": "2-D Dynamic Programming",
+  "difficulty": "Hard",
+  "link": "longest-increasing-path-in-a-matrix/",
+  "code": "0329-longest-increasing-path-in-a-matrix",
+  "url": "https://leetcode.com/problems/longest-increasing-path-in-a-matrix/",
+  "video": "wCc_nd-GiEc"
+ },
+ {
+  "problem": "Regular Expression Matching",
+  "pattern": "2-D Dynamic Programming",
+  "difficulty": "Hard",
+  "link": "regular-expression-matching/",
+  "code": "0010-regular-expression-matching",
+  "url": "https://leetcode.com/problems/regular-expression-matching/",
+  "video": "HAA8mgxlov8"
+ },
+ {
+  "problem": "Best Time to Buy And Sell Stock With Cooldown",
+  "pattern": "2-D Dynamic Programming",
+  "difficulty": "Medium",
+  "link": "best-time-to-buy-and-sell-stock-with-cooldown/",
+  "code": "0309-best-time-to-buy-and-sell-stock-with-cooldown",
+  "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/",
+  "video": "I7j0F7AHpb8"
+ },
+ {
+  "problem": "Coin Change II",
+  "pattern": "2-D Dynamic Programming",
+  "difficulty": "Medium",
+  "link": "coin-change-ii/",
+  "code": "0518-coin-change-ii",
+  "url": "https://leetcode.com/problems/coin-change-ii/",
+  "video": "Mjy4hd2xgrs"
+ },
+ {
+  "problem": "Edit Distance",
+  "pattern": "2-D Dynamic Programming",
+  "difficulty": "Medium",
+  "link": "edit-distance/",
+  "code": "0072-edit-distance",
+  "url": "https://leetcode.com/problems/edit-distance/",
+  "video": "XYi2-LPrwm4"
+ },
+ {
+  "problem": "Interleaving String",
+  "pattern": "2-D Dynamic Programming",
+  "difficulty": "Medium",
+  "link": "interleaving-string/",
+  "code": "0097-interleaving-string",
+  "url": "https://leetcode.com/problems/interleaving-string/",
+  "video": "3Rw3p9LrgvE"
+ },
+ {
+  "problem": "Longest Common Subsequence",
+  "pattern": "2-D Dynamic Programming",
+  "difficulty": "Medium",
+  "link": "longest-common-subsequence/",
+  "code": "1143-longest-common-subsequence",
+  "url": "https://leetcode.com/problems/longest-common-subsequence/",
+  "video": "Ua0GhsJSlWM"
+ },
+ {
+  "problem": "Target Sum",
+  "pattern": "2-D Dynamic Programming",
+  "difficulty": "Medium",
+  "link": "target-sum/",
+  "code": "0494-target-sum",
+  "url": "https://leetcode.com/problems/target-sum/",
+  "video": "g0npyaQtAQM"
+ },
+ {
+  "problem": "Unique Paths",
+  "pattern": "2-D Dynamic Programming",
+  "difficulty": "Medium",
+  "link": "unique-paths/",
+  "code": "0062-unique-paths",
+  "url": "https://leetcode.com/problems/unique-paths/",
+  "video": "IlEsdxuD4lY"
+ },
+ {
+  "problem": "Alien Dictionary",
+  "pattern": "Advanced Graphs",
+  "difficulty": "Hard",
+  "link": "alien-dictionary/",
+  "code": "0269-alien-dictionary",
+  "url": "https://leetcode.com/problems/alien-dictionary/",
+  "video": "6kTZYvNNyps"
+ },
+ {
+  "problem": "Reconstruct Itinerary",
+  "pattern": "Advanced Graphs",
+  "difficulty": "Hard",
+  "link": "reconstruct-itinerary/",
+  "code": "0332-reconstruct-itinerary",
+  "url": "https://leetcode.com/problems/reconstruct-itinerary/",
+  "video": "ZyB_gQ8vqGA"
+ },
+ {
+  "problem": "Swim In Rising Water",
+  "pattern": "Advanced Graphs",
+  "difficulty": "Hard",
+  "link": "swim-in-rising-water/",
+  "code": "0778-swim-in-rising-water",
+  "url": "https://leetcode.com/problems/swim-in-rising-water/",
+  "video": "amvrKlMLuGY"
+ },
+ {
+  "problem": "Cheapest Flights Within K Stops",
+  "pattern": "Advanced Graphs",
+  "difficulty": "Medium",
+  "link": "cheapest-flights-within-k-stops/",
+  "code": "0787-cheapest-flights-within-k-stops",
+  "url": "https://leetcode.com/problems/cheapest-flights-within-k-stops/",
+  "video": "5eIK3zUdYmE"
+ },
+ {
+  "problem": "Min Cost to Connect All Points",
+  "pattern": "Advanced Graphs",
+  "difficulty": "Medium",
+  "link": "min-cost-to-connect-all-points/",
+  "code": "1584-min-cost-to-connect-all-points",
+  "url": "https://leetcode.com/problems/min-cost-to-connect-all-points/",
+  "video": "f7JOBJIC-NA"
+ },
+ {
+  "problem": "Network Delay Time",
+  "pattern": "Advanced Graphs",
+  "difficulty": "Medium",
+  "link": "network-delay-time/",
+  "code": "0743-network-delay-time",
+  "url": "https://leetcode.com/problems/network-delay-time/",
+  "video": "EaphyqKU4PQ"
+ },
+ {
+  "problem": "Contains Duplicate",
+  "pattern": "Arrays & Hashing",
+  "difficulty": "Easy",
+  "link": "contains-duplicate/",
+  "code": "0217-contains-duplicate",
+  "url": "https://leetcode.com/problems/contains-duplicate/",
+  "video": "3OamzN90kPg"
+ },
+ {
+  "problem": "Two Sum",
+  "pattern": "Arrays & Hashing",
+  "difficulty": "Easy",
+  "link": "two-sum/",
+  "code": "0001-two-sum",
+  "url": "https://leetcode.com/problems/two-sum/",
+  "video": "KLlXCFG5TnA"
+ },
+ {
+  "problem": "Valid Anagram",
+  "pattern": "Arrays & Hashing",
+  "difficulty": "Easy",
+  "link": "valid-anagram/",
+  "code": "0242-valid-anagram",
+  "url": "https://leetcode.com/problems/valid-anagram/",
+  "video": "9UtInBqnCgA"
+ },
+ {
+  "problem": "Encode and Decode Strings",
+  "pattern": "Arrays & Hashing",
+  "difficulty": "Medium",
+  "link": "encode-and-decode-strings/",
+  "code": "0271-encode-and-decode-strings",
+  "url": "https://leetcode.com/problems/encode-and-decode-strings/",
+  "video": "B1k_sxOSgv8"
+ },
+ {
+  "problem": "Group Anagrams",
+  "pattern": "Arrays & Hashing",
+  "difficulty": "Medium",
+  "link": "group-anagrams/",
+  "code": "0049-group-anagrams",
+  "url": "https://leetcode.com/problems/group-anagrams/",
+  "video": "vzdNOK2oB2E"
+ },
+ {
+  "problem": "Longest Consecutive Sequence",
+  "pattern": "Arrays & Hashing",
+  "difficulty": "Medium",
+  "link": "longest-consecutive-sequence/",
+  "code": "0128-longest-consecutive-sequence",
+  "url": "https://leetcode.com/problems/longest-consecutive-sequence/",
+  "video": "P6RZZMu_maU"
+ },
+ {
+  "problem": "Product of Array Except Self",
+  "pattern": "Arrays & Hashing",
+  "difficulty": "Medium",
+  "link": "product-of-array-except-self/",
+  "code": "0238-product-of-array-except-self",
+  "url": "https://leetcode.com/problems/product-of-array-except-self/",
+  "video": "bNvIQI2wAjk"
+ },
+ {
+  "problem": "Top K Frequent Elements",
+  "pattern": "Arrays & Hashing",
+  "difficulty": "Medium",
+  "link": "top-k-frequent-elements/",
+  "code": "0347-top-k-frequent-elements",
+  "url": "https://leetcode.com/problems/top-k-frequent-elements/",
+  "video": "YPTqKIgVk-k"
+ },
+ {
+  "problem": "Valid Sudoku",
+  "pattern": "Arrays & Hashing",
+  "difficulty": "Medium",
+  "link": "valid-sudoku/",
+  "code": "0036-valid-sudoku",
+  "url": "https://leetcode.com/problems/valid-sudoku/",
+  "video": "TjFXEUCMqI8"
+ },
+ {
+  "problem": "N Queens",
+  "pattern": "Backtracking",
+  "difficulty": "Hard",
+  "link": "n-queens/",
+  "code": "0051-n-queens",
+  "url": "https://leetcode.com/problems/n-queens/",
+  "video": "Ph95IHmRp5M"
+ },
+ {
+  "problem": "Combination Sum",
+  "pattern": "Backtracking",
+  "difficulty": "Medium",
+  "link": "combination-sum/",
+  "code": "0039-combination-sum",
+  "url": "https://leetcode.com/problems/combination-sum/",
+  "video": "GBKI9VSKdGg"
+ },
+ {
+  "problem": "Combination Sum II",
+  "pattern": "Backtracking",
+  "difficulty": "Medium",
+  "link": "combination-sum-ii/",
+  "code": "0040-combination-sum-ii",
+  "url": "https://leetcode.com/problems/combination-sum-ii/",
+  "video": "rSA3t6BDDwg"
+ },
+ {
+  "problem": "Letter Combinations of a Phone Number",
+  "pattern": "Backtracking",
+  "difficulty": "Medium",
+  "link": "letter-combinations-of-a-phone-number/",
+  "code": "0017-letter-combinations-of-a-phone-number",
+  "url": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/",
+  "video": "0snEunUacZY"
+ },
+ {
+  "problem": "Palindrome Partitioning",
+  "pattern": "Backtracking",
+  "difficulty": "Medium",
+  "link": "palindrome-partitioning/",
+  "code": "0131-palindrome-partitioning",
+  "url": "https://leetcode.com/problems/palindrome-partitioning/",
+  "video": "3jvWodd7ht0"
+ },
+ {
+  "problem": "Permutations",
+  "pattern": "Backtracking",
+  "difficulty": "Medium",
+  "link": "permutations/",
+  "code": "0046-permutations",
+  "url": "https://leetcode.com/problems/permutations/",
+  "video": "s7AvT7cGdSo"
+ },
+ {
+  "problem": "Subsets",
+  "pattern": "Backtracking",
+  "difficulty": "Medium",
+  "link": "subsets/",
+  "code": "0078-subsets",
+  "url": "https://leetcode.com/problems/subsets/",
+  "video": "REOH22Xwdkk"
+ },
+ {
+  "problem": "Subsets II",
+  "pattern": "Backtracking",
+  "difficulty": "Medium",
+  "link": "subsets-ii/",
+  "code": "0090-subsets-ii",
+  "url": "https://leetcode.com/problems/subsets-ii/",
+  "video": "Vn2v6ajA7U0"
+ },
+ {
+  "problem": "Word Search",
+  "pattern": "Backtracking",
+  "difficulty": "Medium",
+  "link": "word-search/",
+  "code": "0079-word-search",
+  "url": "https://leetcode.com/problems/word-search/",
+  "video": "pfiQ_PS1g8E"
+ },
+ {
+  "problem": "Binary Search",
+  "pattern": "Binary Search",
+  "difficulty": "Easy",
+  "link": "binary-search/",
+  "code": "0704-binary-search",
+  "url": "https://leetcode.com/problems/binary-search/",
+  "video": "s4DPM8ct1pI"
+ },
+ {
+  "problem": "Median of Two Sorted Arrays",
+  "pattern": "Binary Search",
+  "difficulty": "Hard",
+  "link": "median-of-two-sorted-arrays/",
+  "code": "0004-median-of-two-sorted-arrays",
+  "url": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
+  "video": "q6IEA26hvXc"
+ },
+ {
+  "problem": "Find Minimum In Rotated Sorted Array",
+  "pattern": "Binary Search",
+  "difficulty": "Medium",
+  "link": "find-minimum-in-rotated-sorted-array/",
+  "code": "0153-find-minimum-in-rotated-sorted-array",
+  "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
+  "video": "nIVW4P8b1VA"
+ },
+ {
+  "problem": "Koko Eating Bananas",
+  "pattern": "Binary Search",
+  "difficulty": "Medium",
+  "link": "koko-eating-bananas/",
+  "code": "0875-koko-eating-bananas",
+  "url": "https://leetcode.com/problems/koko-eating-bananas/",
+  "video": "U2SozAs9RzA"
+ },
+ {
+  "problem": "Search In Rotated Sorted Array",
+  "pattern": "Binary Search",
+  "difficulty": "Medium",
+  "link": "search-in-rotated-sorted-array/",
+  "code": "0033-search-in-rotated-sorted-array",
+  "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+  "video": "U8XENwh8Oy8"
+ },
+ {
+  "problem": "Search a 2D Matrix",
+  "pattern": "Binary Search",
+  "difficulty": "Medium",
+  "link": "search-a-2d-matrix/",
+  "code": "0074-search-a-2d-matrix",
+  "url": "https://leetcode.com/problems/search-a-2d-matrix/",
+  "video": "Ber2pi2C0j0"
+ },
+ {
+  "problem": "Time Based Key Value Store",
+  "pattern": "Binary Search",
+  "difficulty": "Medium",
+  "link": "time-based-key-value-store/",
+  "code": "0981-time-based-key-value-store",
+  "url": "https://leetcode.com/problems/time-based-key-value-store/",
+  "video": "fu2cD_6E8Hw"
+ },
+ {
+  "problem": "Counting Bits",
+  "pattern": "Bit Manipulation",
+  "difficulty": "Easy",
+  "link": "counting-bits/",
+  "code": "0338-counting-bits",
+  "url": "https://leetcode.com/problems/counting-bits/",
+  "video": "RyBM56RIWrM"
+ },
+ {
+  "problem": "Missing Number",
+  "pattern": "Bit Manipulation",
+  "difficulty": "Easy",
+  "link": "missing-number/",
+  "code": "0268-missing-number",
+  "url": "https://leetcode.com/problems/missing-number/",
+  "video": "WnPLSRLSANE"
+ },
+ {
+  "problem": "Number of 1 Bits",
+  "pattern": "Bit Manipulation",
+  "difficulty": "Easy",
+  "link": "number-of-1-bits/",
+  "code": "0191-number-of-1-bits",
+  "url": "https://leetcode.com/problems/number-of-1-bits/",
+  "video": "5Km3utixwZs"
+ },
+ {
+  "problem": "Reverse Bits",
+  "pattern": "Bit Manipulation",
+  "difficulty": "Easy",
+  "link": "reverse-bits/",
+  "code": "0190-reverse-bits",
+  "url": "https://leetcode.com/problems/reverse-bits/",
+  "video": "UcoN6UjAI64"
+ },
+ {
+  "problem": "Single Number",
+  "pattern": "Bit Manipulation",
+  "difficulty": "Easy",
+  "link": "single-number/",
+  "code": "0136-single-number",
+  "url": "https://leetcode.com/problems/single-number/",
+  "video": "qMPX1AOa83k"
+ },
+ {
+  "problem": "Reverse Integer",
+  "pattern": "Bit Manipulation",
+  "difficulty": "Medium",
+  "link": "reverse-integer/",
+  "code": "0007-reverse-integer",
+  "url": "https://leetcode.com/problems/reverse-integer/",
+  "video": "HAgLH58IgJQ"
+ },
+ {
+  "problem": "Sum of Two Integers",
+  "pattern": "Bit Manipulation",
+  "difficulty": "Medium",
+  "link": "sum-of-two-integers/",
+  "code": "0371-sum-of-two-integers",
+  "url": "https://leetcode.com/problems/sum-of-two-integers/",
+  "video": "gVUrDV4tZfY"
+ },
+ {
+  "problem": "Word Ladder",
+  "pattern": "Graphs",
+  "difficulty": "Hard",
+  "link": "word-ladder/",
+  "code": "0127-word-ladder",
+  "url": "https://leetcode.com/problems/word-ladder/",
+  "video": "h9iTnkgv05E"
+ },
+ {
+  "problem": "Clone Graph",
+  "pattern": "Graphs",
+  "difficulty": "Medium",
+  "link": "clone-graph/",
+  "code": "0133-clone-graph",
+  "url": "https://leetcode.com/problems/clone-graph/",
+  "video": "mQeF6bN8hMk"
+ },
+ {
+  "problem": "Course Schedule",
+  "pattern": "Graphs",
+  "difficulty": "Medium",
+  "link": "course-schedule/",
+  "code": "0207-course-schedule",
+  "url": "https://leetcode.com/problems/course-schedule/",
+  "video": "EgI5nU9etnU"
+ },
+ {
+  "problem": "Course Schedule II",
+  "pattern": "Graphs",
+  "difficulty": "Medium",
+  "link": "course-schedule-ii/",
+  "code": "0210-course-schedule-ii",
+  "url": "https://leetcode.com/problems/course-schedule-ii/",
+  "video": "Akt3glAwyfY"
+ },
+ {
+  "problem": "Graph Valid Tree",
+  "pattern": "Graphs",
+  "difficulty": "Medium",
+  "link": "graph-valid-tree/",
+  "code": "0261-graph-valid-tree",
+  "url": "https://leetcode.com/problems/graph-valid-tree/",
+  "video": "bXsUuownnoQ"
+ },
+ {
+  "problem": "Max Area of Island",
+  "pattern": "Graphs",
+  "difficulty": "Medium",
+  "link": "max-area-of-island/",
+  "code": "0695-max-area-of-island",
+  "url": "https://leetcode.com/problems/max-area-of-island/",
+  "video": "iJGr1OtmH0c"
+ },
+ {
+  "problem": "Number of Connected Components In An Undirected Graph",
+  "pattern": "Graphs",
+  "difficulty": "Medium",
+  "link": "number-of-connected-components-in-an-undirected-graph/",
+  "code": "0323-number-of-connected-components-in-an-undirected-graph",
+  "url": "https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/",
+  "video": "8f1XPm4WOUc"
+ },
+ {
+  "problem": "Number of Islands",
+  "pattern": "Graphs",
+  "difficulty": "Medium",
+  "link": "number-of-islands/",
+  "code": "0200-number-of-islands",
+  "url": "https://leetcode.com/problems/number-of-islands/",
+  "video": "pV2kpPD66nE"
+ },
+ {
+  "problem": "Pacific Atlantic Water Flow",
+  "pattern": "Graphs",
+  "difficulty": "Medium",
+  "link": "pacific-atlantic-water-flow/",
+  "code": "0417-pacific-atlantic-water-flow",
+  "url": "https://leetcode.com/problems/pacific-atlantic-water-flow/",
+  "video": "s-VkcjHqkGI"
+ },
+ {
+  "problem": "Redundant Connection",
+  "pattern": "Graphs",
+  "difficulty": "Medium",
+  "link": "redundant-connection/",
+  "code": "0684-redundant-connection",
+  "url": "https://leetcode.com/problems/redundant-connection/",
+  "video": "FXWRE67PLL0"
+ },
+ {
+  "problem": "Rotting Oranges",
+  "pattern": "Graphs",
+  "difficulty": "Medium",
+  "link": "rotting-oranges/",
+  "code": "0994-rotting-oranges",
+  "url": "https://leetcode.com/problems/rotting-oranges/",
+  "video": "y704fEOx0s0"
+ },
+ {
+  "problem": "Surrounded Regions",
+  "pattern": "Graphs",
+  "difficulty": "Medium",
+  "link": "surrounded-regions/",
+  "code": "0130-surrounded-regions",
+  "url": "https://leetcode.com/problems/surrounded-regions/",
+  "video": "9z2BunfoZ5Y"
+ },
+ {
+  "problem": "Walls And Gates",
+  "pattern": "Graphs",
+  "difficulty": "Medium",
+  "link": "walls-and-gates/",
+  "code": "0286-walls-and-gates",
+  "url": "https://leetcode.com/problems/walls-and-gates/",
+  "video": "e69C6xhiSQE"
+ },
+ {
+  "problem": "Gas Station",
+  "pattern": "Greedy",
+  "difficulty": "Medium",
+  "link": "gas-station/",
+  "code": "0134-gas-station",
+  "url": "https://leetcode.com/problems/gas-station/",
+  "video": "lJwbPZGo05A"
+ },
+ {
+  "problem": "Hand of Straights",
+  "pattern": "Greedy",
+  "difficulty": "Medium",
+  "link": "hand-of-straights/",
+  "code": "0846-hand-of-straights",
+  "url": "https://leetcode.com/problems/hand-of-straights/",
+  "video": "amnrMCVd2YI"
+ },
+ {
+  "problem": "Jump Game",
+  "pattern": "Greedy",
+  "difficulty": "Medium",
+  "link": "jump-game/",
+  "code": "0055-jump-game",
+  "url": "https://leetcode.com/problems/jump-game/",
+  "video": "Yan0cv2cLy8"
+ },
+ {
+  "problem": "Jump Game II",
+  "pattern": "Greedy",
+  "difficulty": "Medium",
+  "link": "jump-game-ii/",
+  "code": "0045-jump-game-ii",
+  "url": "https://leetcode.com/problems/jump-game-ii/",
+  "video": "dJ7sWiOoK7g"
+ },
+ {
+  "problem": "Maximum Subarray",
+  "pattern": "Greedy",
+  "difficulty": "Medium",
+  "link": "maximum-subarray/",
+  "code": "0053-maximum-subarray",
+  "url": "https://leetcode.com/problems/maximum-subarray/",
+  "video": "5WZl3MMT0Eg"
+ },
+ {
+  "problem": "Merge Triplets to Form Target Triplet",
+  "pattern": "Greedy",
+  "difficulty": "Medium",
+  "link": "merge-triplets-to-form-target-triplet/",
+  "code": "1899-merge-triplets-to-form-target-triplet",
+  "url": "https://leetcode.com/problems/merge-triplets-to-form-target-triplet/",
+  "video": "kShkQLQZ9K4"
+ },
+ {
+  "problem": "Partition Labels",
+  "pattern": "Greedy",
+  "difficulty": "Medium",
+  "link": "partition-labels/",
+  "code": "0763-partition-labels",
+  "url": "https://leetcode.com/problems/partition-labels/",
+  "video": "B7m8UmZE-vw"
+ },
+ {
+  "problem": "Valid Parenthesis String",
+  "pattern": "Greedy",
+  "difficulty": "Medium",
+  "link": "valid-parenthesis-string/",
+  "code": "0678-valid-parenthesis-string",
+  "url": "https://leetcode.com/problems/valid-parenthesis-string/",
+  "video": "QhPdNS143Qg"
+ },
+ {
+  "problem": "Kth Largest Element In a Stream",
+  "pattern": "Heap / Priority Queue",
+  "difficulty": "Easy",
+  "link": "kth-largest-element-in-a-stream/",
+  "code": "0703-kth-largest-element-in-a-stream",
+  "url": "https://leetcode.com/problems/kth-largest-element-in-a-stream/",
+  "video": "hOjcdrqMoQ8"
+ },
+ {
+  "problem": "Last Stone Weight",
+  "pattern": "Heap / Priority Queue",
+  "difficulty": "Easy",
+  "link": "last-stone-weight/",
+  "code": "1046-last-stone-weight",
+  "url": "https://leetcode.com/problems/last-stone-weight/",
+  "video": "B-QCq79-Vfw"
+ },
+ {
+  "problem": "Find Median From Data Stream",
+  "pattern": "Heap / Priority Queue",
+  "difficulty": "Hard",
+  "link": "find-median-from-data-stream/",
+  "code": "0295-find-median-from-data-stream",
+  "url": "https://leetcode.com/problems/find-median-from-data-stream/",
+  "video": "itmhHWaHupI"
+ },
+ {
+  "problem": "Design Twitter",
+  "pattern": "Heap / Priority Queue",
+  "difficulty": "Medium",
+  "link": "design-twitter/",
+  "code": "0355-design-twitter",
+  "url": "https://leetcode.com/problems/design-twitter/",
+  "video": "pNichitDD2E"
+ },
+ {
+  "problem": "K Closest Points to Origin",
+  "pattern": "Heap / Priority Queue",
+  "difficulty": "Medium",
+  "link": "k-closest-points-to-origin/",
+  "code": "0973-k-closest-points-to-origin",
+  "url": "https://leetcode.com/problems/k-closest-points-to-origin/",
+  "video": "rI2EBUEMfTk"
+ },
+ {
+  "problem": "Kth Largest Element In An Array",
+  "pattern": "Heap / Priority Queue",
+  "difficulty": "Medium",
+  "link": "kth-largest-element-in-an-array/",
+  "code": "0215-kth-largest-element-in-an-array",
+  "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+  "video": "XEmy13g1Qxc"
+ },
+ {
+  "problem": "Task Scheduler",
+  "pattern": "Heap / Priority Queue",
+  "difficulty": "Medium",
+  "link": "task-scheduler/",
+  "code": "0621-task-scheduler",
+  "url": "https://leetcode.com/problems/task-scheduler/",
+  "video": "s8p8ukTyA2I"
+ },
+ {
+  "problem": "Meeting Rooms",
+  "pattern": "Intervals",
+  "difficulty": "Easy",
+  "link": "meeting-rooms/",
+  "code": "0252-meeting-rooms",
+  "url": "https://leetcode.com/problems/meeting-rooms/",
+  "video": "PaJxqZVPhbg"
+ },
+ {
+  "problem": "Minimum Interval to Include Each Query",
+  "pattern": "Intervals",
+  "difficulty": "Hard",
+  "link": "minimum-interval-to-include-each-query/",
+  "code": "1851-minimum-interval-to-include-each-query",
+  "url": "https://leetcode.com/problems/minimum-interval-to-include-each-query/",
+  "video": "5hQ5WWW5awQ"
+ },
+ {
+  "problem": "Insert Interval",
+  "pattern": "Intervals",
+  "difficulty": "Medium",
+  "link": "insert-interval/",
+  "code": "0057-insert-interval",
+  "url": "https://leetcode.com/problems/insert-interval/",
+  "video": "A8NUOmlwOlM"
+ },
+ {
+  "problem": "Meeting Rooms II",
+  "pattern": "Intervals",
+  "difficulty": "Medium",
+  "link": "meeting-rooms-ii/",
+  "code": "0253-meeting-rooms-ii",
+  "url": "https://leetcode.com/problems/meeting-rooms-ii/",
+  "video": "FdzJmTCVyJU"
+ },
+ {
+  "problem": "Merge Intervals",
+  "pattern": "Intervals",
+  "difficulty": "Medium",
+  "link": "merge-intervals/",
+  "code": "0056-merge-intervals",
+  "url": "https://leetcode.com/problems/merge-intervals/",
+  "video": "44H3cEC2fFM"
+ },
+ {
+  "problem": "Non Overlapping Intervals",
+  "pattern": "Intervals",
+  "difficulty": "Medium",
+  "link": "non-overlapping-intervals/",
+  "code": "0435-non-overlapping-intervals",
+  "url": "https://leetcode.com/problems/non-overlapping-intervals/",
+  "video": "nONCGxWoUfM"
+ },
+ {
+  "problem": "Linked List Cycle",
+  "pattern": "Linked List",
+  "difficulty": "Easy",
+  "link": "linked-list-cycle/",
+  "code": "0141-linked-list-cycle",
+  "url": "https://leetcode.com/problems/linked-list-cycle/",
+  "video": "gBTe7lFR3vc"
+ },
+ {
+  "problem": "Merge Two Sorted Lists",
+  "pattern": "Linked List",
+  "difficulty": "Easy",
+  "link": "merge-two-sorted-lists/",
+  "code": "0021-merge-two-sorted-lists",
+  "url": "https://leetcode.com/problems/merge-two-sorted-lists/",
+  "video": "XIdigk956u0"
+ },
+ {
+  "problem": "Reverse Linked List",
+  "pattern": "Linked List",
+  "difficulty": "Easy",
+  "link": "reverse-linked-list/",
+  "code": "0206-reverse-linked-list",
+  "url": "https://leetcode.com/problems/reverse-linked-list/",
+  "video": "G0_I-ZF0S38"
+ },
+ {
+  "problem": "Merge K Sorted Lists",
+  "pattern": "Linked List",
+  "difficulty": "Hard",
+  "link": "merge-k-sorted-lists/",
+  "code": "0023-merge-k-sorted-lists",
+  "url": "https://leetcode.com/problems/merge-k-sorted-lists/",
+  "video": "q5a5OiGbT6Q"
+ },
+ {
+  "problem": "Reverse Nodes In K Group",
+  "pattern": "Linked List",
+  "difficulty": "Hard",
+  "link": "reverse-nodes-in-k-group/",
+  "code": "0025-reverse-nodes-in-k-group",
+  "url": "https://leetcode.com/problems/reverse-nodes-in-k-group/",
+  "video": "1UOPsfP85V4"
+ },
+ {
+  "problem": "Add Two Numbers",
+  "pattern": "Linked List",
+  "difficulty": "Medium",
+  "link": "add-two-numbers/",
+  "code": "0002-add-two-numbers",
+  "url": "https://leetcode.com/problems/add-two-numbers/",
+  "video": "wgFPrzTjm7s"
+ },
+ {
+  "problem": "Copy List With Random Pointer",
+  "pattern": "Linked List",
+  "difficulty": "Medium",
+  "link": "copy-list-with-random-pointer/",
+  "code": "0138-copy-list-with-random-pointer",
+  "url": "https://leetcode.com/problems/copy-list-with-random-pointer/",
+  "video": "5Y2EiZST97Y"
+ },
+ {
+  "problem": "Find The Duplicate Number",
+  "pattern": "Linked List",
+  "difficulty": "Medium",
+  "link": "find-the-duplicate-number/",
+  "code": "0287-find-the-duplicate-number",
+  "url": "https://leetcode.com/problems/find-the-duplicate-number/",
+  "video": "wjYnzkAhcNk"
+ },
+ {
+  "problem": "LRU Cache",
+  "pattern": "Linked List",
+  "difficulty": "Medium",
+  "link": "lru-cache/",
+  "code": "0146-lru-cache",
+  "url": "https://leetcode.com/problems/lru-cache/",
+  "video": "7ABFKPK2hD4"
+ },
+ {
+  "problem": "Remove Nth Node From End of List",
+  "pattern": "Linked List",
+  "difficulty": "Medium",
+  "link": "remove-nth-node-from-end-of-list/",
+  "code": "0019-remove-nth-node-from-end-of-list",
+  "url": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+  "video": "XVuQxVej6y8"
+ },
+ {
+  "problem": "Reorder List",
+  "pattern": "Linked List",
+  "difficulty": "Medium",
+  "link": "reorder-list/",
+  "code": "0143-reorder-list",
+  "url": "https://leetcode.com/problems/reorder-list/",
+  "video": "S5bfdUTrKLM"
+ },
+ {
+  "problem": "Happy Number",
+  "pattern": "Math & Geometry",
+  "difficulty": "Easy",
+  "link": "happy-number/",
+  "code": "0202-happy-number",
+  "url": "https://leetcode.com/problems/happy-number/",
+  "video": "ljz85bxOYJ0"
+ },
+ {
+  "problem": "Plus One",
+  "pattern": "Math & Geometry",
+  "difficulty": "Easy",
+  "link": "plus-one/",
+  "code": "0066-plus-one",
+  "url": "https://leetcode.com/problems/plus-one/",
+  "video": "jIaA8boiG1s"
+ },
+ {
+  "problem": "Detect Squares",
+  "pattern": "Math & Geometry",
+  "difficulty": "Medium",
+  "link": "detect-squares/",
+  "code": "2013-detect-squares",
+  "url": "https://leetcode.com/problems/detect-squares/",
+  "video": "bahebearrDc"
+ },
+ {
+  "problem": "Multiply Strings",
+  "pattern": "Math & Geometry",
+  "difficulty": "Medium",
+  "link": "multiply-strings/",
+  "code": "0043-multiply-strings",
+  "url": "https://leetcode.com/problems/multiply-strings/",
+  "video": "1vZswirL8Y8"
+ },
+ {
+  "problem": "Pow(x, n)",
+  "pattern": "Math & Geometry",
+  "difficulty": "Medium",
+  "link": "powx-n/",
+  "code": "0050-powx-n",
+  "url": "https://leetcode.com/problems/powx-n/",
+  "video": "g9YQyYi4IQQ"
+ },
+ {
+  "problem": "Rotate Image",
+  "pattern": "Math & Geometry",
+  "difficulty": "Medium",
+  "link": "rotate-image/",
+  "code": "0048-rotate-image",
+  "url": "https://leetcode.com/problems/rotate-image/",
+  "video": "fMSJSS7eO1w"
+ },
+ {
+  "problem": "Set Matrix Zeroes",
+  "pattern": "Math & Geometry",
+  "difficulty": "Medium",
+  "link": "set-matrix-zeroes/",
+  "code": "0073-set-matrix-zeroes",
+  "url": "https://leetcode.com/problems/set-matrix-zeroes/",
+  "video": "T41rL0L3Pnw"
+ },
+ {
+  "problem": "Spiral Matrix",
+  "pattern": "Math & Geometry",
+  "difficulty": "Medium",
+  "link": "spiral-matrix/",
+  "code": "0054-spiral-matrix",
+  "url": "https://leetcode.com/problems/spiral-matrix/",
+  "video": "BJnMZNwUk1M"
+ },
+ {
+  "problem": "Best Time to Buy And Sell Stock",
+  "pattern": "Sliding Window",
+  "difficulty": "Easy",
+  "link": "best-time-to-buy-and-sell-stock/",
+  "code": "0121-best-time-to-buy-and-sell-stock",
+  "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+  "video": "1pkOgXD63yU"
+ },
+ {
+  "problem": "Minimum Window Substring",
+  "pattern": "Sliding Window",
+  "difficulty": "Hard",
+  "link": "minimum-window-substring/",
+  "code": "0076-minimum-window-substring",
+  "url": "https://leetcode.com/problems/minimum-window-substring/",
+  "video": "jSto0O4AJbM"
+ },
+ {
+  "problem": "Sliding Window Maximum",
+  "pattern": "Sliding Window",
+  "difficulty": "Hard",
+  "link": "sliding-window-maximum/",
+  "code": "0239-sliding-window-maximum",
+  "url": "https://leetcode.com/problems/sliding-window-maximum/",
+  "video": "DfljaUwZsOk"
+ },
+ {
+  "problem": "Longest Repeating Character Replacement",
+  "pattern": "Sliding Window",
+  "difficulty": "Medium",
+  "link": "longest-repeating-character-replacement/",
+  "code": "0424-longest-repeating-character-replacement",
+  "url": "https://leetcode.com/problems/longest-repeating-character-replacement/",
+  "video": "gqXU1UyA8pk"
+ },
+ {
+  "problem": "Longest Substring Without Repeating Characters",
+  "pattern": "Sliding Window",
+  "difficulty": "Medium",
+  "link": "longest-substring-without-repeating-characters/",
+  "code": "0003-longest-substring-without-repeating-characters",
+  "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+  "video": "wiGpQwVHdE0"
+ },
+ {
+  "problem": "Permutation In String",
+  "pattern": "Sliding Window",
+  "difficulty": "Medium",
+  "link": "permutation-in-string/",
+  "code": "0567-permutation-in-string",
+  "url": "https://leetcode.com/problems/permutation-in-string/",
+  "video": "UbyhOgBN834"
+ },
+ {
+  "problem": "Valid Parentheses",
+  "pattern": "Stack",
+  "difficulty": "Easy",
+  "link": "valid-parentheses/",
+  "code": "0020-valid-parentheses",
+  "url": "https://leetcode.com/problems/valid-parentheses/",
+  "video": "WTzjTskDFMg"
+ },
+ {
+  "problem": "Largest Rectangle In Histogram",
+  "pattern": "Stack",
+  "difficulty": "Hard",
+  "link": "largest-rectangle-in-histogram/",
+  "code": "0084-largest-rectangle-in-histogram",
+  "url": "https://leetcode.com/problems/largest-rectangle-in-histogram/",
+  "video": "zx5Sw9130L0"
+ },
+ {
+  "problem": "Car Fleet",
+  "pattern": "Stack",
+  "difficulty": "Medium",
+  "link": "car-fleet/",
+  "code": "0853-car-fleet",
+  "url": "https://leetcode.com/problems/car-fleet/",
+  "video": "Pr6T-3yB9RM"
+ },
+ {
+  "problem": "Daily Temperatures",
+  "pattern": "Stack",
+  "difficulty": "Medium",
+  "link": "daily-temperatures/",
+  "code": "0739-daily-temperatures",
+  "url": "https://leetcode.com/problems/daily-temperatures/",
+  "video": "cTBiBSnjO3c"
+ },
+ {
+  "problem": "Evaluate Reverse Polish Notation",
+  "pattern": "Stack",
+  "difficulty": "Medium",
+  "link": "evaluate-reverse-polish-notation/",
+  "code": "0150-evaluate-reverse-polish-notation",
+  "url": "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
+  "video": "iu0082c4HDE"
+ },
+ {
+  "problem": "Generate Parentheses",
+  "pattern": "Stack",
+  "difficulty": "Medium",
+  "link": "generate-parentheses/",
+  "code": "0022-generate-parentheses",
+  "url": "https://leetcode.com/problems/generate-parentheses/",
+  "video": "s9fokUqJ76A"
+ },
+ {
+  "problem": "Min Stack",
+  "pattern": "Stack",
+  "difficulty": "Medium",
+  "link": "min-stack/",
+  "code": "0155-min-stack",
+  "url": "https://leetcode.com/problems/min-stack/",
+  "video": "qkLl7nAwDPo"
+ },
+ {
+  "problem": "Balanced Binary Tree",
+  "pattern": "Trees",
+  "difficulty": "Easy",
+  "link": "balanced-binary-tree/",
+  "code": "0110-balanced-binary-tree",
+  "url": "https://leetcode.com/problems/balanced-binary-tree/",
+  "video": "QfJsau0ItOY"
+ },
+ {
+  "problem": "Diameter of Binary Tree",
+  "pattern": "Trees",
+  "difficulty": "Easy",
+  "link": "diameter-of-binary-tree/",
+  "code": "0543-diameter-of-binary-tree",
+  "url": "https://leetcode.com/problems/diameter-of-binary-tree/",
+  "video": "bkxqA8Rfv04"
+ },
+ {
+  "problem": "Invert Binary Tree",
+  "pattern": "Trees",
+  "difficulty": "Easy",
+  "link": "invert-binary-tree/",
+  "code": "0226-invert-binary-tree",
+  "url": "https://leetcode.com/problems/invert-binary-tree/",
+  "video": "OnSn2XEQ4MY"
+ },
+ {
+  "problem": "Maximum Depth of Binary Tree",
+  "pattern": "Trees",
+  "difficulty": "Easy",
+  "link": "maximum-depth-of-binary-tree/",
+  "code": "0104-maximum-depth-of-binary-tree",
+  "url": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
+  "video": "hTM3phVI6YQ"
+ },
+ {
+  "problem": "Same Tree",
+  "pattern": "Trees",
+  "difficulty": "Easy",
+  "link": "same-tree/",
+  "code": "0100-same-tree",
+  "url": "https://leetcode.com/problems/same-tree/",
+  "video": "vRbbcKXCxOw"
+ },
+ {
+  "problem": "Subtree of Another Tree",
+  "pattern": "Trees",
+  "difficulty": "Easy",
+  "link": "subtree-of-another-tree/",
+  "code": "0572-subtree-of-another-tree",
+  "url": "https://leetcode.com/problems/subtree-of-another-tree/",
+  "video": "E36O5SWp-LE"
+ },
+ {
+  "problem": "Binary Tree Maximum Path Sum",
+  "pattern": "Trees",
+  "difficulty": "Hard",
+  "link": "binary-tree-maximum-path-sum/",
+  "code": "0124-binary-tree-maximum-path-sum",
+  "url": "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
+  "video": "Hr5cWUld4vU"
+ },
+ {
+  "problem": "Serialize And Deserialize Binary Tree",
+  "pattern": "Trees",
+  "difficulty": "Hard",
+  "link": "serialize-and-deserialize-binary-tree/",
+  "code": "0297-serialize-and-deserialize-binary-tree",
+  "url": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/",
+  "video": "u4JAi2JJhI8"
+ },
+ {
+  "problem": "Binary Tree Level Order Traversal",
+  "pattern": "Trees",
+  "difficulty": "Medium",
+  "link": "binary-tree-level-order-traversal/",
+  "code": "0102-binary-tree-level-order-traversal",
+  "url": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
+  "video": "6ZnyEApgFYg"
+ },
+ {
+  "problem": "Binary Tree Right Side View",
+  "pattern": "Trees",
+  "difficulty": "Medium",
+  "link": "binary-tree-right-side-view/",
+  "code": "0199-binary-tree-right-side-view",
+  "url": "https://leetcode.com/problems/binary-tree-right-side-view/",
+  "video": "d4zLyf32e3I"
+ },
+ {
+  "problem": "Construct Binary Tree From Preorder And Inorder Traversal",
+  "pattern": "Trees",
+  "difficulty": "Medium",
+  "link": "construct-binary-tree-from-preorder-and-inorder-traversal/",
+  "code": "0105-construct-binary-tree-from-preorder-and-inorder-traversal",
+  "url": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/",
+  "video": "ihj4IQGZ2zc"
+ },
+ {
+  "problem": "Count Good Nodes In Binary Tree",
+  "pattern": "Trees",
+  "difficulty": "Medium",
+  "link": "count-good-nodes-in-binary-tree/",
+  "code": "1448-count-good-nodes-in-binary-tree",
+  "url": "https://leetcode.com/problems/count-good-nodes-in-binary-tree/",
+  "video": "7cp5imvDzl4"
+ },
+ {
+  "problem": "Kth Smallest Element In a Bst",
+  "pattern": "Trees",
+  "difficulty": "Medium",
+  "link": "kth-smallest-element-in-a-bst/",
+  "code": "0230-kth-smallest-element-in-a-bst",
+  "url": "https://leetcode.com/problems/kth-smallest-element-in-a-bst/",
+  "video": "5LUXSvjmGCw"
+ },
+ {
+  "problem": "Lowest Common Ancestor of a Binary Search Tree",
+  "pattern": "Trees",
+  "difficulty": "Medium",
+  "link": "lowest-common-ancestor-of-a-binary-search-tree/",
+  "code": "0235-lowest-common-ancestor-of-a-binary-search-tree",
+  "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/",
+  "video": "gs2LMfuOR9k"
+ },
+ {
+  "problem": "Validate Binary Search Tree",
+  "pattern": "Trees",
+  "difficulty": "Medium",
+  "link": "validate-binary-search-tree/",
+  "code": "0098-validate-binary-search-tree",
+  "url": "https://leetcode.com/problems/validate-binary-search-tree/",
+  "video": "s6ATEkipzow"
+ },
+ {
+  "problem": "Word Search II",
+  "pattern": "Tries",
+  "difficulty": "Hard",
+  "link": "word-search-ii/",
+  "code": "0212-word-search-ii",
+  "url": "https://leetcode.com/problems/word-search-ii/",
+  "video": "asbcE9mZz_U"
+ },
+ {
+  "problem": "Design Add And Search Words Data Structure",
+  "pattern": "Tries",
+  "difficulty": "Medium",
+  "link": "design-add-and-search-words-data-structure/",
+  "code": "0211-design-add-and-search-words-data-structure",
+  "url": "https://leetcode.com/problems/design-add-and-search-words-data-structure/",
+  "video": "BTf05gs_8iU"
+ },
+ {
+  "problem": "Implement Trie Prefix Tree",
+  "pattern": "Tries",
+  "difficulty": "Medium",
+  "link": "implement-trie-prefix-tree/",
+  "code": "0208-implement-trie-prefix-tree",
+  "url": "https://leetcode.com/problems/implement-trie-prefix-tree/",
+  "video": "oobqoCJlHA0"
+ },
+ {
+  "problem": "Valid Palindrome",
+  "pattern": "Two Pointers",
+  "difficulty": "Easy",
+  "link": "valid-palindrome/",
+  "code": "0125-valid-palindrome",
+  "url": "https://leetcode.com/problems/valid-palindrome/",
+  "video": "jJXJ16kPFWg"
+ },
+ {
+  "problem": "Trapping Rain Water",
+  "pattern": "Two Pointers",
+  "difficulty": "Hard",
+  "link": "trapping-rain-water/",
+  "code": "0042-trapping-rain-water",
+  "url": "https://leetcode.com/problems/trapping-rain-water/",
+  "video": "ZI2z5pq0TqA"
+ },
+ {
+  "problem": "3Sum",
+  "pattern": "Two Pointers",
+  "difficulty": "Medium",
+  "link": "3sum/",
+  "code": "0015-3sum",
+  "url": "https://leetcode.com/problems/3sum/",
+  "video": "jzZsG8n2R9A"
+ },
+ {
+  "problem": "Container With Most Water",
+  "pattern": "Two Pointers",
+  "difficulty": "Medium",
+  "link": "container-with-most-water/",
+  "code": "0011-container-with-most-water",
+  "url": "https://leetcode.com/problems/container-with-most-water/",
+  "video": "UuiTKBwPgAo"
+ },
+ {
+  "problem": "Two Sum II Input Array Is Sorted",
+  "pattern": "Two Pointers",
+  "difficulty": "Medium",
+  "link": "two-sum-ii-input-array-is-sorted/",
+  "code": "0167-two-sum-ii-input-array-is-sorted",
+  "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+  "video": "cQ1Oz4ckceM"
+ }
+]

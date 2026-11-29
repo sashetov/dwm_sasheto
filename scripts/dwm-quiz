@@ -1,0 +1,7 @@
+#!/bin/sh
+set -eu
+if ! command -v focus-ops >/dev/null 2>&1; then
+	echo "dwm-quiz: focus-ops not found; install dwm-sasheto" >&2
+	exit 1
+fi
+exec focus-ops document "$@"
