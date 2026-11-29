@@ -1,0 +1,32 @@
+#!/bin/sh
+set -u
+
+if pgrep -x xsecurelock >/dev/null 2>&1 || pgrep -x slock >/dev/null 2>&1; then
+	exit 0
+fi
+
+x_tty=
+for sid in $(loginctl list-sessions --no-legend 2>/dev/null | awk -v u="$USER" '$3 == u { print $1 }'); do
+	type=$(loginctl show-session "$sid" -p Type --value 2>/dev/null || :)
+	tty=$(loginctl show-session "$sid" -p TTY --value 2>/dev/null || :)
+	if [ "$type" = x11 ] && [ -n "$tty" ]; then
+		x_tty=$tty
+	fi
+done
+
+if [ -n "$x_tty" ]; then
+	for sid in $(loginctl list-sessions --no-legend 2>/dev/null |
+			awk -v u="$USER" -v t="$x_tty" '$3 == u && $5 ~ /^tty/ && $5 != t { print $1 }'); do
+		loginctl terminate-session "$sid" >/dev/null 2>&1 || :
+	done
+fi
+
+if command -v xsecurelock >/dev/null 2>&1; then
+	XSECURELOCK_SAVER=${XSECURELOCK_SAVER:-saver_xscreensaver}
+	export XSECURELOCK_SAVER
+	exec xsecurelock
+fi
+
+if command -v slock >/dev/null 2>&1; then
+	exec slock
+fi

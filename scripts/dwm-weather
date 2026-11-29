@@ -1,0 +1,49 @@
+#!/bin/sh
+set -u
+
+cache_dir=${XDG_CACHE_HOME:-$HOME/.cache}/dwm
+cache_file=$cache_dir/weather
+now=$(date +%s)
+lat=${DWM_WEATHER_LAT:-}
+lon=${DWM_WEATHER_LON:-}
+if [ -z "$lat" ] || [ -z "$lon" ]; then
+	printf ' \n'
+	exit 0
+fi
+url="https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m&temperature_unit=celsius"
+
+if [ -r "$cache_file" ]; then
+	IFS=' ' read -r stamp cached < "$cache_file" || :
+	case ${stamp:-} in
+		''|*[!0-9]*) : ;;
+		*)
+			if [ -n "${cached:-}" ] && [ $((now - stamp)) -ge 0 ] && [ $((now - stamp)) -lt 600 ]; then
+				printf '%s°C │ \n' "$cached"
+				exit 0
+			fi
+			;;
+	esac
+fi
+
+if ! command -v curl >/dev/null 2>&1; then
+	printf ' \n'
+	exit 0
+fi
+
+body=$(curl -fsS --max-time 5 "$url" 2>/dev/null) || body=
+
+temp=$(printf '%s\n' "$body" \
+	| sed -n 's/.*"temperature_2m":[[:space:]]*\(-\{0,1\}[0-9][0-9.]*\).*/\1/p' \
+	| head -n 1)
+
+case $temp in
+	''|*[!0-9.-]*|*.*.*)
+		printf ' \n'
+		exit 0
+		;;
+esac
+
+mkdir -p "$cache_dir" 2>/dev/null || :
+printf '%s %s\n' "$now" "$temp" > "$cache_file" 2>/dev/null || :
+
+printf '%s°C │ \n' "$temp"

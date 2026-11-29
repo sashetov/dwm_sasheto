@@ -6,3 +6,17 @@ dwm.c.old
 *.orig
 RPMBUILD
 *.html
+build/
+.pc/
+debian/.debhelper/
+debian/dwm-sasheto/
+debian/debhelper-build-stamp
+debian/files
+*.deb
+*.buildinfo
+*.changes
+debian/*.substvars
+vendor/slstatus/slstatus
+vendor/slstatus/config.h
+debian/slstatus-sasheto/
+*.ddeb

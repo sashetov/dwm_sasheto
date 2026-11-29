@@ -1,0 +1,41 @@
+#!/bin/sh
+set -eu
+
+config=${DWM_LAYOUTS_FILE:-${XDG_CONFIG_HOME:-$HOME/.config}/dwm/layouts}
+if [ -r "$config" ]; then
+	layouts=$(tr ',[:space:]' '  ' < "$config")
+else
+	layouts=${DWM_LAYOUTS:-us}
+fi
+[ -n "$layouts" ] || layouts=us
+
+query=$(setxkbmap -query 2>/dev/null || :)
+layout=$(printf '%s\n' "$query" | awk '/^layout:/ { print $2; exit }')
+variant=$(printf '%s\n' "$query" | awk '/^variant:/ { print $2; exit }')
+current=$layout
+[ -n "$variant" ] && current="$layout:$variant"
+
+apply() {
+	entry=$1
+	lay=${entry%%:*}
+	var=
+	case $entry in
+		*:*) var=${entry#*:} ;;
+	esac
+	if [ -n "$var" ]; then
+		exec setxkbmap -layout "$lay" -variant "$var"
+	fi
+	exec setxkbmap -layout "$lay"
+}
+
+first=
+next=
+for entry in $layouts; do
+	[ -n "$first" ] || first=$entry
+	if [ -n "$next" ]; then
+		apply "$entry"
+	fi
+	[ "$entry" = "$current" ] && next=1
+done
+
+apply "$first"

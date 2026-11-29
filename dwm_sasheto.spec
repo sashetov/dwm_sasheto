@@ -1,6 +1,6 @@
 Name:           dwm
-Version:        6.3
-Release:        8%{?dist}
+Version:        6.8
+Release:        9%{?dist}
 Summary:        Dynamic window manager for X
 %global         _dwmsourcedir       %{_usrsrc}/dwm-user-%{version}-%{release}
 Group:          User Interface/Desktops
@@ -13,15 +13,29 @@ Source2:        dwm-start.1
 # Desktop files
 Source3:        dwm.desktop
 Source4:        dwm-user.desktop
+# Portable helper scripts
+Source5:        dwm-screenshot
+Source6:        dwm-nextkb
+Source7:        dwm-session
+Source8:        dwm-wallpaper
+Source9:        dwm-lock
+Source10:       dwm-idle
+# focus-ops document/exam sessions
+Source11:       focus-ops.tar.gz
+Source12:       focus-ops
+Source13:       dwm-quiz
+Source14:       dwm-lock-timeout
 # Fedora notes referring to dwm-user in dwm(1)
 Patch1:         dwm-5.8.2-user-notes.patch
 # PATCHES FOR DWM_SASHETO:
-Patch2:         config.def.h_sasheto.patch
-Patch3:         dwm-keypressrelease-6.3.patch
-Patch4:         dwm-pertag-6.3.patch
-Patch5:         dwm-gaplessgrid-6.3.patch
-Patch6:         dwm-fibonacci-6.3.patch
-Patch7:         dwm-xdgautostart-6.3.patch
+Patch2:         dwm-keypressrelease-6.8.patch
+Patch3:         dwm-pertag-6.8.patch
+Patch4:         dwm-gaplessgrid-6.8.patch
+Patch5:         dwm-fibonacci-6.8.patch
+Patch6:         dwm-xdgautostart-6.8.patch
+Patch7:         dwm-config-sasheto-6.8.patch
+Patch8:         dwm-root-background-6.8.patch
+Patch9:         dwm-lock-keycode-6.8.patch
 BuildRequires:  binutils
 BuildRequires:  coreutils
 BuildRequires:  fontconfig-devel
@@ -33,7 +47,26 @@ BuildRequires:  libXinerama-devel
 BuildRequires:  make
 BuildRequires:  sed
 Requires:       dmenu
-Requires:       st
+Requires:       slock
+Requires:       xterm
+Requires:       xorg-x11-xkb-utils
+Requires:       xorg-x11-server-utils
+Requires:       python3
+Requires:       python3-tkinter
+Requires:       python3-pillow
+Requires:       poppler-utils
+Requires:       systemd
+Recommends:     maim
+Recommends:     feh
+Recommends:     evolution-data-server
+Recommends:     xss-lock
+Recommends:     xsecurelock
+Recommends:     xscreensaver-base
+Recommends:     xscreensaver-extras
+Recommends:     xscreensaver-gl-extras
+Recommends:     libreoffice-writer
+Recommends:     python3-beautifulsoup4
+Recommends:     python3-matplotlib
 
 
 %description
@@ -65,13 +98,13 @@ reads user's header file and creates custom dwm build for user to use on
 the fly.
 
 %prep
-%autosetup
+%autosetup -p1
 # Nuke the silent build.
 sed -i -e 's|\t@|\t|' Makefile
 # Insert optflags
 sed -i -e 's|-Os|%{optflags}|' config.mk
-# No strip for debuginfo, and insert ldflags to enhance the security.
-sed -i -e 's|-s ${LIBS}|%{?__global_ldflags} ${LIBS}|' config.mk
+# Insert ldflags to enhance the security.
+sed -i -e 's|^LDFLAGS = .*|LDFLAGS = %{?__global_ldflags} ${LIBS}|' config.mk
 # X includedir path fix
 sed -i -e 's|X11INC = .*|X11INC = %{_includedir}|' config.mk
 # libdir path fix
@@ -97,6 +130,8 @@ install -m644 -p -t %{buildroot}%{_dwmsourcedir} \
 	dwm.1 \
 	dwm.c \
 	dwm.png \
+	gaplessgrid.c \
+	fibonacci.c \
 	Makefile \
 	transient.c \
 	util.c \
@@ -104,13 +139,36 @@ install -m644 -p -t %{buildroot}%{_dwmsourcedir} \
 mkdir -p %{buildroot}%{_datadir}/xsessions
 install -m644 %{SOURCE3} %{buildroot}%{_datadir}/xsessions/dwm.desktop
 install -m644 %{SOURCE4} %{buildroot}%{_datadir}/xsessions/dwm-user.desktop
+install -m755 %{SOURCE5} %{buildroot}%{_bindir}/dwm-screenshot
+install -m755 %{SOURCE6} %{buildroot}%{_bindir}/dwm-nextkb
+install -m755 %{SOURCE7} %{buildroot}%{_bindir}/dwm-session
+install -m755 %{SOURCE8} %{buildroot}%{_bindir}/dwm-wallpaper
+install -m755 %{SOURCE9} %{buildroot}%{_bindir}/dwm-lock
+install -m755 %{SOURCE10} %{buildroot}%{_bindir}/dwm-idle
+install -m755 %{SOURCE12} %{buildroot}%{_bindir}/focus-ops
+install -m755 %{SOURCE13} %{buildroot}%{_bindir}/dwm-quiz
+install -m755 %{SOURCE14} %{buildroot}%{_bindir}/dwm-lock-timeout
+install -d %{buildroot}%{_prefix}/lib/focus-ops
+tar -xzf %{SOURCE11} -C %{buildroot}%{_prefix}/lib/focus-ops --strip-components=1
+install -Dm644 dwm.png %{buildroot}%{_datadir}/pixmaps/dwm.png
 
 %files
 %license LICENSE
 %doc README
 %{_bindir}/%{name}
+%{_bindir}/dwm-screenshot
+%{_bindir}/dwm-nextkb
+%{_bindir}/dwm-session
+%{_bindir}/dwm-wallpaper
+%{_bindir}/dwm-lock
+%{_bindir}/dwm-idle
+%{_bindir}/focus-ops
+%{_bindir}/dwm-quiz
+%{_bindir}/dwm-lock-timeout
+%{_prefix}/lib/focus-ops
 %{_mandir}/man1/%{name}.1*
 %{_datadir}/xsessions/dwm.desktop
+%{_datadir}/pixmaps/dwm.png
 
 %files user
 %{_bindir}/%{name}-start
@@ -119,11 +177,25 @@ install -m644 %{SOURCE4} %{buildroot}%{_datadir}/xsessions/dwm-user.desktop
 %{_dwmsourcedir}
 
 %changelog
-# Fri Oct 28 2022 sashetov's release <alexander@vassilevski.com> - 6.3
+* Sat Nov 28 2026 dwm-sasheto maintainers <oss@vassilevski.com> - 6.8-9
+- Added focus-ops document/exam sessions and dwm-quiz/dwm-lock-timeout
+- Fixed dwm-idle ordering so the configured lock timeout is honored
+
+* Tue Nov 03 2026 dwm-sasheto maintainers <oss@vassilevski.com> - 6.8-2
+- Added sepia bar style, Super+Escape language switching, dwm-lang indicator
+- Added wallpaper helper, calendar alarm autostart, notification summary
+
+* Tue Nov 03 2026 dwm-sasheto maintainers <oss@vassilevski.com> - 6.8-1
+- Rebased custom patches on dwm 6.8
+- Standardized patch series for %autosetup -p1
+- Added portable dwm-screenshot and dwm-nextkb helpers
+- Modernized the X session desktop entry for GDM and other display managers
+
+* Fri Oct 28 2022 dwm-sasheto maintainers <oss@vassilevski.com> - 6.3
 - added autostart patch on Fedora 36
 
-* Mon Mar 28 2022 sashetov's release <alexander@vassilevski.com> - 6.3
-- Rebuilt my sashetov with dwm 6.3 sources for fedora 35 with custom patches
+* Mon Mar 28 2022 dwm-sasheto maintainers <oss@vassilevski.com> - 6.3
+- Rebuilt with custom patches with dwm 6.3 sources for fedora 35 with custom patches
 
 * Thu Jul 12 2018 Fedora Release Engineering <releng@fedoraproject.org> - 6.1-8
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_29_Mass_Rebuild
@@ -199,10 +271,10 @@ install -m644 %{SOURCE4} %{buildroot}%{_datadir}/xsessions/dwm-user.desktop
 * Wed Dec 21 2011 Petr Šabata <contyk@redhat.com> - 6.0-1
 - 6.0 bump
 
-* Mon Jul 11 2011 Petr Sabata <contyk@redhat.com> - 5.9-1
+* Mon Jul 11 2011 Petr Sabata <psabata@redhat.com> - 5.9-1
 - 5.9 bump
 
-* Mon Jun 27 2011 Petr Sabata <contyk@redhat.com> - 5.8.2-9
+* Mon Jun 27 2011 Petr Sabata <psabata@redhat.com> - 5.8.2-9
 - Remove now obsolete defattr
 - Move dwm-start(.1) substitutions to install section since we don't want to
   modify sources in place

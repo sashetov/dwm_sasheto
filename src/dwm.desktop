@@ -1,12 +1,10 @@
 [Desktop Entry]
 Type=Application
-Encoding=UTF-8
 Name=dwm
 GenericName=Window Manager
 Comment=Dynamic window manager for X
-Exec=dwm
+Exec=dwm-session
+TryExec=dwm-session
+Icon=dwm
 Terminal=false
-TryExec=dwm
-
-[Window Manager]
-SessionManaged=true
+DesktopNames=dwm;

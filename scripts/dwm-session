@@ -1,0 +1,54 @@
+#!/bin/sh
+set -u
+
+if command -v dunst >/dev/null 2>&1 && ! pgrep -x dunst >/dev/null 2>&1; then
+	dunst >/dev/null 2>&1 &
+fi
+
+if command -v tmux >/dev/null 2>&1; then
+	tmux set-environment -g DBUS_SESSION_BUS_ADDRESS "unix:path=/run/user/$(id -u)/bus" >/dev/null 2>&1 || :
+	tmux set-environment -g XDG_RUNTIME_DIR "/run/user/$(id -u)" >/dev/null 2>&1 || :
+fi
+
+for name in goa-daemon evolution-source-registry evolution-calendar-factory; do
+	for pid in $(pgrep -u "$USER" -f "/usr/libexec/$name" 2>/dev/null); do
+		addr=$(tr '\0' '\n' < "/proc/$pid/environ" 2>/dev/null | sed -n 's/^DBUS_SESSION_BUS_ADDRESS=//p')
+		case $addr in
+			*run/user/*/bus*) : ;;
+			?*) kill "$pid" 2>/dev/null || : ;;
+		esac
+	done
+done
+
+
+statuscmd=
+if command -v slstatus-sasheto >/dev/null 2>&1; then
+	statuscmd=slstatus-sasheto
+elif command -v slstatus >/dev/null 2>&1; then
+	statuscmd=slstatus
+fi
+if [ -n "$statuscmd" ] && ! pgrep -f "$statuscmd" >/dev/null 2>&1; then
+	"$statuscmd" >/dev/null 2>&1 &
+fi
+
+if [ -x /usr/libexec/evolution-data-server/evolution-alarm-notify ] &&
+   ! pgrep -f '/usr/libexec/evolution-data-server/evolution-alarm-notify' >/dev/null 2>&1; then
+	/usr/libexec/evolution-data-server/evolution-alarm-notify >/dev/null 2>&1 &
+fi
+
+if command -v xsetroot >/dev/null 2>&1; then
+	xsetroot -solid "${DWM_ROOT_COLOR:-#15120e}" >/dev/null 2>&1 || :
+fi
+
+if command -v dwm-wallpaper >/dev/null 2>&1; then
+	( sleep 1; dwm-wallpaper >/dev/null 2>&1 || : ) &
+fi
+
+if command -v dwm-idle >/dev/null 2>&1; then
+	dwm-idle >/dev/null 2>&1 &
+fi
+
+if [ "$#" -gt 0 ]; then
+	exec "$@"
+fi
+exec dwm

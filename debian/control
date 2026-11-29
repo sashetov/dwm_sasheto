@@ -1,0 +1,32 @@
+Source: dwm-sasheto
+Section: x11
+Priority: optional
+Maintainer: dwm-sasheto maintainers <oss@vassilevski.com>
+Build-Depends: debhelper-compat (= 13), libx11-dev, libxft-dev, libxinerama-dev, libfontconfig1-dev, libdbus-1-dev, pkg-config
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+Homepage: https://github.com/sashetov/dwm_sasheto
+
+Package: dwm-sasheto
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, suckless-tools, xterm, x11-xkb-utils, x11-xserver-utils, xclip, feh | xwallpaper, xss-lock, xsecurelock, xscreensaver-data, python3, python3-tk, python3-pil, poppler-utils, systemd
+Recommends: slstatus-sasheto, evolution-data-server, xscreensaver-gl, maim | scrot | gnome-screenshot | imagemagick, libreoffice-writer, python3-bs4, python3-matplotlib
+Provides: x-window-manager, dwm
+Conflicts: dwm
+Replaces: dwm
+Description: dynamic window manager for X (custom build)
+ dwm is a dynamic window manager for X. It manages windows in tiled, monocle
+ and floating layouts. This package adds per-tag layouts, key press/release
+ bindings, gapless grid, fibonacci layouts, and XDG autostart support. It
+ installs a GDM/X session entry named dwm.
+
+Package: slstatus-sasheto
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, curl, dunst, iproute2, python3-minimal, libglib2.0-bin
+Recommends: dwm-sasheto
+Description: status line for dwm (custom build)
+ slstatus writes system status to the root window name for dwm's bar. This
+ package reports hostname, load, CPU and GPU temperatures, CPU/RAM/disk usage,
+ IP address, battery (when present), local weather, notification count, latest
+ notification text, and date/time. It talks directly to dunst over D-Bus and
+ includes portable dwm-* helper scripts.

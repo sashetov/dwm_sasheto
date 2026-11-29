@@ -1,0 +1,41 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@
+
+override_dh_auto_build:
+	./scripts/build-dwm.sh --build-dir $(CURDIR)/build
+	./scripts/build-slstatus.sh --build-dir $(CURDIR)/build/slstatus
+
+override_dh_auto_install:
+	install -d debian/dwm-sasheto/usr/bin
+	install -m755 build/dwm-6.8/dwm debian/dwm-sasheto/usr/bin/dwm
+	install -m755 scripts/dwm-session debian/dwm-sasheto/usr/bin/dwm-session
+	install -m755 scripts/dwm-wallpaper debian/dwm-sasheto/usr/bin/dwm-wallpaper
+	install -m755 scripts/dwm-lock debian/dwm-sasheto/usr/bin/dwm-lock
+	install -m755 scripts/dwm-idle debian/dwm-sasheto/usr/bin/dwm-idle
+	install -m755 scripts/dwm-screenshot debian/dwm-sasheto/usr/bin/dwm-screenshot
+	install -m755 scripts/dwm-nextkb debian/dwm-sasheto/usr/bin/dwm-nextkb
+	install -m755 scripts/focus-ops debian/dwm-sasheto/usr/bin/focus-ops
+	install -m755 scripts/dwm-quiz debian/dwm-sasheto/usr/bin/dwm-quiz
+	install -m755 scripts/dwm-lock-timeout debian/dwm-sasheto/usr/bin/dwm-lock-timeout
+	install -d debian/dwm-sasheto/usr/lib/focus-ops
+	cp -a vendor/focus-ops/focus_ops debian/dwm-sasheto/usr/lib/focus-ops/
+	find debian/dwm-sasheto/usr/lib/focus-ops -type d -name __pycache__ -prune -exec rm -rf {} +
+	install -d debian/dwm-sasheto/usr/share/man/man1
+	sed 's/VERSION/6.8/g' build/dwm-6.8/dwm.1 > debian/dwm-sasheto/usr/share/man/man1/dwm.1
+	chmod 644 debian/dwm-sasheto/usr/share/man/man1/dwm.1
+	install -Dm644 src/dwm.desktop debian/dwm-sasheto/usr/share/xsessions/dwm.desktop
+	install -Dm644 src/dwm.png debian/dwm-sasheto/usr/share/pixmaps/dwm.png
+
+	install -d debian/slstatus-sasheto/usr/bin
+	install -m755 build/slstatus/slstatus debian/slstatus-sasheto/usr/bin/slstatus-sasheto
+	for helper in dwm-cpu-temp dwm-gpu-temp dwm-ip dwm-battery dwm-weather dwm-lang dwm-calendar dwm-calendar-sync; do \
+		install -m755 scripts/$$helper debian/slstatus-sasheto/usr/bin/$$helper; \
+	done
+	install -Dm644 vendor/slstatus/slstatus.1 debian/slstatus-sasheto/usr/share/man/man1/slstatus-sasheto.1
+
+override_dh_auto_clean:
+	rm -rf build
+
+override_dh_auto_test:

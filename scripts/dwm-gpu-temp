@@ -1,0 +1,48 @@
+#!/bin/sh
+set -u
+
+cache_dir=${XDG_CACHE_HOME:-$HOME/.cache}/dwm
+cache_file=$cache_dir/gpu-temp
+now=$(date +%s)
+
+if [ -r "$cache_file" ]; then
+	IFS=' ' read -r stamp cached < "$cache_file" || :
+	case ${stamp:-} in
+		''|*[!0-9]*) : ;;
+		*)
+			if [ -n "${cached:-}" ] && [ $((now - stamp)) -ge 0 ] && [ $((now - stamp)) -lt 5 ]; then
+				printf 'GPU %s°C │ \n' "$cached"
+				exit 0
+			fi
+			;;
+	esac
+fi
+
+if ! command -v nvidia-smi >/dev/null 2>&1; then
+	printf ' \n'
+	exit 0
+fi
+
+raw=$(nvidia-smi --query-gpu=temperature.gpu --format=csv,noheader,nounits 2>/dev/null) || raw=
+
+value=
+for temp in $raw; do
+	case $temp in
+		''|*[!0-9]*) continue ;;
+	esac
+	if [ -z "$value" ]; then
+		value=$temp
+	else
+		value=$value/$temp
+	fi
+done
+
+if [ -z "$value" ]; then
+	printf ' \n'
+	exit 0
+fi
+
+mkdir -p "$cache_dir" 2>/dev/null || :
+printf '%s %s\n' "$now" "$value" > "$cache_file" 2>/dev/null || :
+
+printf 'GPU %s°C │ \n' "$value"

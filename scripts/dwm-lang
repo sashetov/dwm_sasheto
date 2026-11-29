@@ -1,0 +1,20 @@
+#!/bin/sh
+set -u
+
+query=$(setxkbmap -query 2>/dev/null || :)
+layout=$(printf '%s\n' "$query" | awk '/^layout:/ { print $2; exit }')
+variant=$(printf '%s\n' "$query" | awk '/^variant:/ { print $2; exit }')
+
+label=
+if [ -n "${layout:-}" ]; then
+	label=$(printf '%s' "$layout" | tr '[:lower:]' '[:upper:]')
+	if [ -n "${variant:-}" ]; then
+		label="$label-$(printf '%s' "$variant" | tr '[:lower:]' '[:upper:]')"
+	fi
+fi
+
+if [ -n "${label:-}" ]; then
+	printf '%s │ \n' "$label"
+else
+	printf ' \n'
+fi

@@ -1,0 +1,16 @@
+#!/bin/sh
+set -u
+
+image=${DWM_WALLPAPER:-${XDG_DATA_HOME:-$HOME/.local/share}/dwm/wallpaper.jpg}
+[ -r "$image" ] || exit 0
+
+if command -v feh >/dev/null 2>&1; then
+	exec feh --no-fehbg --bg-center "$image"
+fi
+if command -v xwallpaper >/dev/null 2>&1; then
+	exec xwallpaper --center "$image"
+fi
+if command -v hsetroot >/dev/null 2>&1; then
+	exec hsetroot -center "$image"
+fi
+exit 0

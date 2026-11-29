@@ -1,9 +1,10 @@
+#!/bin/bash
 export BASE_DIR=`readlink -f .`
 export LOGS_DIR="${BASE_DIR}/logs"
 export RPMBUILD_DIR="${BASE_DIR}/RPMBUILD"
 export DIFF_WORKDIR="/tmp/diff"
-export SRPM_NAME='dwm-6.3.module_f35_sasheto.src.rpm'
-export SRC_TARGZ='dwm-6.3'
+export SRPM_NAME='dwm-6.8.module_f35_sasheto.src.rpm'
+export SRC_TARGZ='dwm-6.8'
 export SPEC_NAME='dwm_sasheto'
 export PATCHES_DIR="${BASE_DIR}/patches/"
 export DEBUG=1
@@ -28,9 +29,9 @@ function prep_from_srpm {
 }
 function prep_from_src_dir {
   set -x
-  cp ${BASE_DIR}/src/{dwm-start,dwm-user.desktop,dwm-start.1,dwm.desktop,dwm-6.3.tar.gz} "${RPMBUILD_DIR}/SOURCES/" && \
-  cp "${BASE_DIR}/src/dwm.spec" "${RPMBUILD_DIR}/SPECS/${SPEC_NAME}.spec" && \
-  tar -xzvf "${BASE_DIR}/src/${SRC_TARGZ}.tar.gz" -C "${RPMBUILD_DIR}/BUILD/"
+  cp ${BASE_DIR}/src/{dwm-start,dwm-user.desktop,dwm-start.1,dwm.desktop,dwm-6.8.tar.gz} "${RPMBUILD_DIR}/SOURCES/" && \
+  cp ${BASE_DIR}/scripts/{dwm-screenshot,dwm-nextkb,dwm-session,dwm-wallpaper,dwm-lock,dwm-idle,focus-ops,dwm-quiz,dwm-lock-timeout} "${RPMBUILD_DIR}/SOURCES/"
+  tar -C "${BASE_DIR}/vendor" -czf "${RPMBUILD_DIR}/SOURCES/focus-ops.tar.gz" focus-ops
   set +x
 }
 function prep_build_from_spec {

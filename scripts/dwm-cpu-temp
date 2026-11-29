@@ -1,0 +1,40 @@
+#!/bin/sh
+set -u
+
+max=
+
+for hwmon in /sys/class/hwmon/hwmon*; do
+	[ -r "$hwmon/name" ] || continue
+	[ "$(cat "$hwmon/name" 2>/dev/null)" = coretemp ] || continue
+	for input in "$hwmon"/temp*_input; do
+		[ -r "$input" ] || continue
+		value=$(cat "$input" 2>/dev/null) || continue
+		case $value in
+			''|*[!0-9-]*) continue ;;
+		esac
+		if [ -z "$max" ] || [ "$value" -gt "$max" ]; then
+			max=$value
+		fi
+	done
+done
+
+if [ -z "$max" ]; then
+	for zone in /sys/class/thermal/thermal_zone*; do
+		[ -r "$zone/type" ] || continue
+		[ "$(cat "$zone/type" 2>/dev/null)" = x86_pkg_temp ] || continue
+		[ -r "$zone/temp" ] || continue
+		value=$(cat "$zone/temp" 2>/dev/null) || continue
+		case $value in
+			''|*[!0-9-]*) continue ;;
+		esac
+		if [ -z "$max" ] || [ "$value" -gt "$max" ]; then
+			max=$value
+		fi
+	done
+fi
+
+if [ -n "$max" ]; then
+	printf '%s°C │ \n' "$((max / 1000))"
+else
+	printf ' \n'
+fi
